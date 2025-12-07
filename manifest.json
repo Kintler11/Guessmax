@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "Guessmax",
+    "version": "0.1",
+    "content_scripts": [
+        {
+            "matches": ["https://www.youtube.com/*"],
+            "js": ["./content_scripts/view_matcher.js"]
+        }
+    ],
+    "permissions": [
+        "scripting"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ]
+}
